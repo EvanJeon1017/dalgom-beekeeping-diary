@@ -9,3 +9,21 @@ remotion/
 *.mp3
 *.wav
 *.webp
+
+# 비밀 정보가 실수로 올라가지 않게 막는 목록
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+*credential*
+*credentials*
+*secret*
+*token*
+*.cookies
+cookies.txt
+settings.local.json
+.claude/
+# 음성 서비스 내려받기 목록(작업 번호가 들어 있음)
+*받을목록.txt
