@@ -30,7 +30,7 @@ PARTS = {
    (3, 16.2, 18.8, "우리 벌들이야…!", "Those are our bees...!"),
    (4, 8.2, 11.0, "…배가 고파서 그만.", "...I was just so hungry."),
   ]),
- '78': dict(out='mv_act78.mp4', clips=['MV_P_싸움.mp4', 'MV_Q_방패와자물쇠.mp4', 'MV_R_꿀벌합류.mp4', 'MV_S_꿀을나눔.mp4', 'MV_T_귀환.mp4'],
+ '78': dict(out='mv_act78.mp4', clips=['MV_P_싸움.mp4', 'MV_Q_방패와자물쇠.mp4', 'MV_R_꿀벌합류.mp4', 'MV_S2_물리침.mp4', 'MV_T_귀환.mp4'],
   narr=[(1, 7.7, 'N09_마음이흔들리면.mp3'), (2, 8.0, 'N10_작은벌도모이면.mp3'), (3, 15.5, 'N11_지키는힘은.mp3'), (4, 2.3, 'V12_올해꿀은.mp3'), (4, 12.9, 'N13_꿀벌이사는계곡에는.mp3')],
   subs=[
    (0, 3.6, 5.9, "이번엔 안 날아가요!", "I won't be blown away this time!"),
@@ -40,7 +40,7 @@ PARTS = {
    (2, 4.7, 6.3, "여왕벌님…!", "The queen bees...!"),
    (2, 8.0, 11.2, "작은 벌도 모이면 누구보다 강하단다.", "Even small bees, together, are stronger than anyone."),
    (2, 17.9, 19.0, "같이 가자!", "Let's go together!"),
-   (3, 10.0, 13.6, "배고프면 말해요. 꿀은 나눠 먹는 거예요.", "If you're hungry, just say so. Honey is for sharing."),
+   (3, 7.9, 9.9, "썩 물러가라!", "Begone!"),
    (3, 15.5, 18.9, "지키는 힘은, 빼앗는 힘보다 오래간단다.", "The power to protect lasts longer than the power to take."),
    (4, 3.4, 5.8, "올해 꿀은, 나눠 먹자꾸나.", "This year, let's share the honey."),
    (4, 8.3, 12.4, "다녀왔어. …약속, 지켰지?", "I'm back. ...I kept my promise, didn't I?"),
