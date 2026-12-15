@@ -1,0 +1,13 @@
+[1:a]aresample=44100,aformat=channel_layouts=stereo,volume=0.42,asplit=2[m1a][m1b];
+[2:a]aresample=44100,aformat=channel_layouts=stereo,volume=0.20,asplit=3[m2a][m2b][m2c];
+[3:a]aresample=44100,aformat=channel_layouts=stereo,volume=0.20,asplit=2[m3a][m3b];
+[4:a]aresample=44100,aformat=channel_layouts=stereo,volume=0.20[m4];
+[m1a]atrim=0:52.2,afade=t=in:d=1.5,afade=t=out:st=49.7:d=2.5,adelay=0:all=1[s1];
+[m2a]atrim=0:60,afade=t=in:d=1.5,afade=t=out:st=58:d=2,adelay=52160:all=1[s2];
+[m2b]atrim=29:60,asetpts=PTS-STARTPTS,afade=t=in:d=2,afade=t=out:st=28:d=3,adelay=112000:all=1[s3];
+[m3a]atrim=0:118,afade=t=in:d=2,afade=t=out:st=114:d=4,adelay=142760:all=1[s4];
+[m3b]atrim=0:86.5,afade=t=in:d=4,afade=t=out:st=83.5:d=3,adelay=256800:all=1[s5];
+[m2c]atrim=0:40.2,afade=t=in:d=2,afade=t=out:st=37.2:d=3,adelay=343300:all=1[s6];
+[m4]afade=t=in:d=1,afade=t=out:st=77:d=3,adelay=383500:all=1[s7];
+[m1b]atrim=0:20.3,afade=t=in:d=2,afade=t=out:st=16.3:d=4,adelay=463500:all=1[s8];
+[0:a][s1][s2][s3][s4][s5][s6][s7][s8]amix=inputs=9:duration=first:normalize=0,alimiter=limit=0.95[a]
